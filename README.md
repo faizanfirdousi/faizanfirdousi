@@ -2,7 +2,7 @@
 
 A curious CS student who loves learning, building, and tinkering with cool stuff — always digging into how things work underneath.
 
-🔭 **Open to internships** in backend, infrastructure and ML systems. I've had 10 PRs merged into open-source projects like llm-d, PipeCD and Keploy.
+🔭 **Open to internships** in backend, infrastructure and ML systems.
 
 <p align="left">
   <a href="https://faizn.site"><img src="https://img.shields.io/badge/faizn.site-000000?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
